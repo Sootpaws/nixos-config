@@ -2,7 +2,7 @@
 
 { ... }: {
     system.stateVersion = "24.05";
-    home-manager.users.primary.home.stateVersion = "26.05";
+    home-manager.users.primary.home.stateVersion = "26.11";
 
     # System architecture
     nixpkgs.hostPlatform = "x86_64-linux";
