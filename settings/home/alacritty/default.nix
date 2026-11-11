@@ -1,5 +1,6 @@
 { osConfig, ... }: {
     wayland.windowManager.sway.customConfig.openKeybinds.t = "alacritty";
+    wayland.windowManager.sway.customConfig.openKeybinds.r = "alacritty --command nu";
     programs.alacritty = {
         settings = {
             terminal.shell = "zellij";
