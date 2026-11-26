@@ -26,6 +26,9 @@ in {
             "filemanager.showignored" = false;
             hlsearch = true;
             multiopen = "vsplit";
+            hltaberrors = true;
+            keepautoindent = true;
+            pageoverlap = 10;
             rmtrailingws = true;
             scrollbar = true;
             scrollspeed = 8;
