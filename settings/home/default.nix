@@ -2,6 +2,7 @@
     imports = [
         ./alacritty
         ./btop
+        ./chipass
         ./direnv
         ./git
         ./librewolf

@@ -1,8 +1,6 @@
 # Home Manager configuration for graphical environments
 
 { pkgs, config, osConfig, ... }: {
-    imports = [ ../../settings/home/keepassxc ];
-
     # Have Home Manager manage XDG directories
     xdg = {
         enable = true;
@@ -31,7 +29,6 @@
         pavucontrol
         tor-browser
         signal-desktop
-        chipass
         libreoffice
         gimp
         krita
