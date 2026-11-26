@@ -31,7 +31,7 @@
         pavucontrol
         tor-browser
         signal-desktop
-        keepassxc
+        chipass
         libreoffice
         gimp
         krita
